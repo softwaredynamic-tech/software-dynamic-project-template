@@ -24,7 +24,16 @@ Invoca $setup-project para personalizar un producto. Ejemplo de primer mensaje:
 
 > $grill-with-docs Quiero poder archivar una nota y recuperarla después. Prepara el intent para que lo revise.
 
-Tras aprobar el resultado, el agente crea spec, plan y pruebas sin pausas rutinarias. Para revisar una spec concreta, pide que se detenga en ella. Al retomar una tarea, menciona la clave o la incidencia y usa $handoff al cerrar. Consulta AGENTS.md. Los hooks previenen algunos errores comunes, no sustituyen permisos ni protección del servidor.
+## Diseño opcional antes del Spec
+
+Al revisar el Intent de un cambio visible puedes elegir una de estas respuestas.
+
+- «Apruebo el Intent. Quiero revisar el diseño». Codex ejecuta `$ui-design` y te pasa un enlace local del worktree. Prueba el flujo con datos ficticios, pide ajustes o responde «Apruebo el diseño v1» indicando la versión que viste.
+- «Apruebo el Intent. Omite el diseño». Codex pasa directamente al Spec. Los cambios sin interfaz siguen este camino automáticamente.
+
+Puedes aportar un diseño existente. Si solicitas revisión, Codex debe esperar tu aprobación de la versión vigente antes del Spec. El prototipo, las capturas y las decisiones se guardan en `docs/designs/<clave>/`. La URL es temporal. Para retomarlo pide «$ui-design vuelve a mostrarme la última versión de <clave>». La revisión final del navegador compara el resultado con el diseño aprobado.
+
+Estas pausas dependen de las instrucciones del agente. Tras resolver el diseño, el agente crea spec, plan y pruebas sin pausas rutinarias. Para revisar una spec concreta, pide que se detenga en ella. Al retomar una tarea, menciona la clave o la incidencia y usa $handoff al cerrar. Consulta AGENTS.md. Los hooks previenen algunos errores comunes, no sustituyen permisos ni protección del servidor.
 
 ## Dos funcionalidades simultáneas
 Desde la raíz, abre una terminal por línea de trabajo. Estos comandos crean ramas con nombre y directorios hermanos.
