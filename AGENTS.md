@@ -4,9 +4,10 @@ Use Spanish with Carli. Read GLOSSARY.md and only the relevant docs/adr entries.
 
 ## Workflow
 - One independent change per worktree. For a new feature use feat/<issue>-<slug> or feat/<slug> from main. Check the current branch before committing. Never push directly to main. Use GitHub Issues and Projects per docs/agents/issue-tracker.md.
-- Use one key YYYY-MM-short-name in docs/intent, docs/specs and docs/plans. If resuming, read the matching files, branch diff and current plan checkpoint before asking questions. Do not infer approval from file existence.
+- Use one key YYYY-MM-short-name in docs/intent, docs/designs, docs/specs and docs/plans. If resuming, read the matching files, branch diff and current plan checkpoint before asking questions. Do not infer approval from file existence.
 - Material behavior change: use write-intent. The user approves the intent. Record explicit approval. For a trivial correction use a short issue and regression test where applicable.
-- After approval run write-spec and write-plan. Show a brief spec summary and continue immediately unless scope, sensitive access, costs, irreversible changes or an unresolved business choice need the user's decision. If requested, pause for spec review. A changed outcome requires a revised intent.
+- After intent approval, check the design choice. For visible changes offer ui-design during intent review unless already decided. Skip for nonvisual work or explicit opt-out. If requested, run ui-design and wait for explicit approval of the current revision before write-spec. Apply this rule on resume and direct skill calls too.
+- Once design is approved or skipped, run write-spec and write-plan. Show a brief spec summary and continue immediately unless scope, sensitive access, costs, irreversible changes or an unresolved business choice need the user's decision. If requested, pause for spec review. A changed outcome requires a revised intent.
 - Plans and tests need no human approval. Run tdd independently. Do not change expected behavior just to turn a test green. Record evidence, including failed or unavailable checks. Use handoff to leave a resumable plan.
 - Before completion run npm run check, npm run test:e2e for changed flows, and npm run build. Stop dev first in this checkout. UI changes also require browser-check via browser_review. Review using REVIEW.md. Describe unresolved risks. Do not deploy, publish or merge without authorization.
 

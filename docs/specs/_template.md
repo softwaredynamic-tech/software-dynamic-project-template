@@ -1,5 +1,6 @@
 # Spec · <clave>
 Intent: docs/intent/<clave>.md
+Diseño: enlace y versión aprobada o motivo de omisión
 ## Requisitos
 - FR-1
 ## Datos, acceso y estados de interfaz
