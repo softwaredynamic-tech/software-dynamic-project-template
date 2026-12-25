@@ -1,0 +1,33 @@
+services:
+  - type: web
+    name: software-dynamic-web
+    runtime: node
+    branch: main
+    region: ohio
+    plan: starter
+    autoDeployTrigger: "off"
+    buildCommand: npm ci --include=dev && npm run build
+    preDeployCommand: npm run db:migrate
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: "24"
+      - key: NODE_ENV
+        value: production
+      - key: DATABASE_URL
+        fromDatabase:
+          name: software-dynamic-db
+          property: connectionString
+      - key: BETTER_AUTH_SECRET
+        generateValue: true
+      - key: GOOGLE_CLIENT_ID
+        sync: false
+      - key: GOOGLE_CLIENT_SECRET
+        sync: false
+databases:
+  - name: software-dynamic-db
+    region: ohio
+    plan: basic-256mb
+    postgresMajorVersion: "17"
+    ipAllowList: []

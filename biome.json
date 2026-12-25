@@ -1,0 +1,27 @@
+{
+  "files": {
+    "includes": [
+      "app/**/*.tsx",
+      "app/**/*.ts",
+      "lib/**/*.ts",
+      "features/**/*.ts",
+      "features/**/*.tsx",
+      "components/**/*.tsx",
+      "scripts/**/*.mjs",
+      "scripts/**/*.ts",
+      "e2e/**/*.ts",
+      "*.ts"
+    ]
+  },
+  "formatter": {
+    "enabled": true,
+    "indentStyle": "space",
+    "lineWidth": 105
+  },
+  "linter": {
+    "enabled": true,
+    "rules": {
+      "preset": "recommended"
+    }
+  }
+}

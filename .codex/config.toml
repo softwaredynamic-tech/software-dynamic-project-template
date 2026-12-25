@@ -1,0 +1,7 @@
+sandbox_mode = "workspace-write"
+approval_policy = "on-request"
+
+[mcp_servers.browser_review]
+command = "node"
+args = ["node_modules/@playwright/mcp/cli.js", "--extension"]
+startup_timeout_sec = 30

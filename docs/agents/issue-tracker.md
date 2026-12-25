@@ -1,0 +1,4 @@
+# GitHub Issues + Projects
+Usa gh auth status y gh project list --owner OWNER. Configura el permiso project con gh auth refresh -s project si hace falta. Anota aquí el propietario y número elegidos al inicializar el proyecto.
+Busca incidencias existentes con gh issue list. Tras autorización crea la incidencia con gh issue create, añade objetivo, exclusiones, criterios, dependencias y rutas de los documentos. Vincula la URL devuelta con npm run board -- OWNER NUMBER https://github.com/OWNER/REPO/issues/12.
+Comprueba el resultado con gh project item-list NUMBER --owner OWNER. Propón columnas Backlog, Ready, In progress, Review y Done. Usa los nombres reales del tablero. Vincula la solicitud de cambios con Closes #12 y deja que los flujos del tablero actualicen estados si están habilitados. Si no hay conexión o permisos conserva el borrador local y comunica lo pendiente.
