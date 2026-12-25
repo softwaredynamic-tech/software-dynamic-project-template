@@ -2,6 +2,8 @@
 
 Base para productos personales con Next.js 16, TypeScript, Tailwind 4, shadcn/ui, PostgreSQL, Drizzle, Better Auth y Codex. La pantalla de notas privadas muestra el flujo completo y se puede reemplazar.
 
+**[Guía rápida para desarrollar una feature con Codex](docs/guia-feature.md)** · Desde la incidencia hasta el cierre del worktree.
+
 ## Primera ejecución en macOS
 Usa Node 24.10 o posterior de la serie 24, npm, Git y Docker Desktop abierto. Descomprime, entra en la carpeta y ejecuta los tres primeros comandos solo si todavía no es un repositorio.
 
