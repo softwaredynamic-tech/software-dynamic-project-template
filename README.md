@@ -1,5 +1,9 @@
 # Software Dynamic Project Template
 
+An AI-assisted Next.js template covering the full software development life cycle (SDLC). Start with requirements and optional UI design, turn specifications into implementation plans, then test, review and deploy. Health checks, database migrations and rollback guidance support ongoing maintenance.
+
+[MIT License](LICENSE) · [Third-party notices](THIRD_PARTY_NOTICES.md)
+
 Base para productos personales con Next.js 16, TypeScript, Tailwind 4, shadcn/ui, PostgreSQL, Drizzle, Better Auth y Codex. La pantalla de notas privadas muestra el flujo completo y se puede reemplazar.
 
 ## Primera ejecución en macOS
